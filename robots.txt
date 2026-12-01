@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nasacocukgiyim.com.tr/sitemap.xml
